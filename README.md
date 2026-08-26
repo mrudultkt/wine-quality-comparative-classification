@@ -90,9 +90,6 @@ Stratification preserves a similar class distribution in the training and test s
 
 The Red Wine dataset was slightly easier to predict overall when accuracy is used, while the White Wine dataset achieved a slightly higher Macro F1-score with Random Forest. Random Forest was the better overall model because it consistently outperformed Logistic Regression on both datasets and both main metrics. The lower-frequency quality classes were the most confusing, with quality 3 having zero recall in both datasets for both models. This indicates that the models struggled to learn patterns for classes with very limited training examples. The confusion matrices also show substantial overlap between neighboring quality levels, particularly around qualities 5, 6, and 7. A useful next improvement would be to address class imbalance using `class_weight='balanced'`, followed by hyperparameter tuning if further optimization is required.
 
-## Project Status
-
-**Completed** — Tasks 1–7 of the comparative study have been completed, including data preparation, baseline modeling, Random Forest modeling, metric comparison, and final conclusions.
 
 ## Repository Structure
 
@@ -100,10 +97,34 @@ The Red Wine dataset was slightly easier to predict overall when accuracy is use
 Wine-Quality-Comparative-Classification/
 ├── winequality-red.csv
 ├── winequality-white.csv
-├── wine_quality_comparative_classification.ipynb
+├── <notebook file name>.ipynb
 └── README.md
 ```
 
-## Notes
+## How to Run
 
-The experiment intentionally keeps preprocessing and the train-test split consistent across datasets to support a fair comparison. The reported Macro F1-score is the primary class-balanced metric used for comparing multi-class performance.
+1. **Clone the repository**
+```bash
+   git clone https://github.com/mrudultkt/wine-quality-comparative-classification.git
+   cd wine-quality-comparative-classification
+```
+
+2. **Install the required dependencies**
+```bash
+   pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+```
+
+3. **Launch Jupyter Notebook**
+```bash
+   jupyter notebook
+```
+
+4. **Open the notebook**
+
+   Open the ipynb file from the Jupyter interface.
+
+5. **Run all cells**
+
+   Use **Cell → Run All** (or run cells sequentially from top to bottom) to reproduce the full comparative study — data loading, EDA, preprocessing, model training, evaluation, and final conclusions.
+
+**Note:** Ensure `winequality-red.csv` and `winequality-white.csv` are in the same directory as the notebook before running, since the notebook loads them using relative paths.
