@@ -125,6 +125,6 @@ Wine-Quality-Comparative-Classification/
 
 5. **Run all cells**
 
-   Use **Cell → Run All** (or run cells sequentially from top to bottom) to reproduce the full comparative study — data loading, EDA, preprocessing, model training, evaluation, and final conclusions.
+    Run cells sequentially from top to bottom to reproduce the full comparative study (data loading, EDA, preprocessing, model training,  evaluation, and final conclusions).
 
 **Note:** Ensure `winequality-red.csv` and `winequality-white.csv` are in the same directory as the notebook before running, since the notebook loads them using relative paths.
